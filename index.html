@@ -1,15 +1,39 @@
-<!doctype html><html><head><meta charset='utf-8'><title>Proposal</title>
-<link rel='stylesheet' href='style.css'></head><body>
-<div class='bg'></div><div id='hearts'></div>
-<div class='card'><h1>Will You Be My Wife? ❤️</h1>
-<div class='buttons'><button id='yes'>Yes ❤️</button><button id='no'>No 💔</button></div></div>
-     <script>
-          function playMusic() {
-               document.getElementById("bgMusic").play();
-          }
-     </script>
-<script src='script.js'></script></body></html>
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Proposal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div id="hearts"></div>
+
+<div class="card">
+    <h1>Will You Be My Wife? ❤️</h1>
+
+    <div class="buttons">
+        <button id="yes">Yes ❤️</button>
+        <button id="no">No 💔</button>
+    </div>
+</div>
+
+
 <audio id="bgMusic" loop>
-     <source src="music.mp3" type="audio/
-       mpeg">
+    <source src="music.mp3" type="audio/mpeg">
 </audio>
+
+
+<script src="script.js"></script>
+
+<script>
+document.getElementById("yes").addEventListener("click", function(){
+    let music = document.getElementById("bgMusic");
+    music.play();
+});
+</script>
+
+</body>
+</html>
