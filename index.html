@@ -21,19 +21,25 @@
 </div>
 
 
-<audio id="bgMusic" loop>
+<audio id="bgMusic">
     <source src="music.mp3" type="audio/mpeg">
 </audio>
-
 
 <script src="script.js"></script>
 
 <script>
-document.getElementById("yes").addEventListener("click", function(){
-    let music = document.getElementById("bgMusic");
-    music.play();
-});
-</script>
+document.getElementById("yes").onclick = function() {
 
-</body>
-</html>
+    let music = document.getElementById("bgMusic");
+
+    music.volume = 0.5;
+    music.play()
+    .then(() => {
+        console.log("Music started");
+    })
+    .catch(error => {
+        console.log("Music blocked:", error);
+    });
+
+};
+</script>
